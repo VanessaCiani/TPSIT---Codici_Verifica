@@ -1,0 +1,18 @@
+<html>
+<head>
+    <style>
+        table, th, td { border: 1px solid black; border-collapse: collapse; padding: 10px; }
+        header, footer { background: #eee; padding: 10px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <header><h1>Header Scelta</h1></header>
+    <table>
+        <tr><th>Esercizio</th><th>Livello</th></tr>
+        <% esercizi.forEach(ex => { %>
+            <tr><td><%= ex.nome %></td><td><%= ex.difficolta %></td></tr>
+        <% }) %>
+    </table>
+    <footer>Footer Scelta</footer>
+</body>
+</html>
